@@ -1,0 +1,25 @@
+{
+  "generator": "built-in image_gen",
+  "background_id": "menu",
+  "name": "Меню · Новогодняя площадь",
+  "master": "Фоны_исходники/menu.png",
+  "source_size": [
+    1672,
+    941
+  ],
+  "source_sha256": "2bff8c57378b6bf36bdb69db26b398618475215c80d35aa452edcd92adbdf396",
+  "files": [
+    {
+      "file": "theme.webp",
+      "size": [
+        1672,
+        941
+      ],
+      "bytes": 105756,
+      "sha256": "36d000788e844165a6d6c38a0ea96cb8fe41cd6c60c1e5cdeda7b10cdb181ec7",
+      "source_sha256": "2bff8c57378b6bf36bdb69db26b398618475215c80d35aa452edcd92adbdf396",
+      "source_master": "Фоны_исходники/menu.png",
+      "prompt_ref": "Background_генерация.json#menu"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#214a60">
+<meta name="color-scheme" content="light">
+<title>Зимние истории — выбери игру</title>
+<link rel="stylesheet" href="assets/ui/paper-ui.css?v=f78536c78d">
+<link rel="stylesheet" href="menu.css?v=0de9d2e636">
+<script defer src="assets/velvet/model-assets.js?v=6ccf3e1cc2"></script><script src="assets/ui/paper-ui.js?v=c698a0c195" defer></script><script defer src="assets/ui/site-config.js?v=7913fba212"></script>
+<script src="assets/ui/winter-scene.js?v=2525e19b6b" defer></script>
+<script src="assets/ui/countdown.js?v=d9209e8d18" defer></script>
+<script src="menu.js?v=cf8eef8013" defer></script>
+<link rel="stylesheet" href="assets/velvet/velvet-theme.css?v=8429a73f49"><link rel="stylesheet" href="assets/velvet/velvet-games.css?v=aa4a812cbc"><script defer src="assets/velvet/velvet-theme.js?v=636ff86498"></script><link rel="stylesheet" href="assets/backgrounds/themed-background.css?v=9639f725ee"></head>
+<body class="paper-page velvet-theme">
+<div class="winter-scene" data-paper-scene aria-hidden="true"></div>
+<div class="paper-grain" aria-hidden="true"></div>
+<div class="snowfall" aria-hidden="true"></div>
+<main class="menu-shell">
+<header class="menu-header">
+<p class="eyebrow"><svg aria-hidden="true"><use href="#paper-star"/></svg>НОВЫЙ ГОД В РМИ<svg aria-hidden="true"><use href="#paper-star"/></svg></p>
+<h1>Скоро Новый год<span class="heading-star" aria-hidden="true">✦</span></h1>
+<section class="countdown-section" aria-label="Отсчёт до Нового года">
+<p class="countdown-caption">До праздника осталось</p>
+<div class="paper-countdown" data-countdown role="timer" aria-live="off">
+<div class="countdown-unit"><span class="countdown-number" data-part="days">—</span><span class="countdown-label" data-label="days">дней</span></div><span class="countdown-separator" aria-hidden="true">:</span>
+<div class="countdown-unit"><span class="countdown-number" data-part="hours">—</span><span class="countdown-label" data-label="hours">часов</span></div><span class="countdown-separator" aria-hidden="true">:</span>
+<div class="countdown-unit"><span class="countdown-number" data-part="minutes">—</span><span class="countdown-label" data-label="minutes">минут</span></div><span class="countdown-separator" aria-hidden="true">:</span>
+<div class="countdown-unit"><span class="countdown-number" data-part="seconds">—</span><span class="countdown-label" data-label="seconds">секунд</span></div>
+</div></section></header>
+<section class="games-section" aria-labelledby="games-title">
+<div class="section-heading"><span class="heading-rule" aria-hidden="true"></span><h2 id="games-title">Во что сыграем?</h2><span class="heading-rule" aria-hidden="true"></span></div>
+<nav id="games" class="game-grid" aria-label="Выбор игры"></nav>
+<noscript><p>Для отсчёта и иллюстраций включите JavaScript. Игры доступны по ссылкам:</p><nav class="fallback-games"><a href="../podarkopad-main/index.html">Подаркопад</a><a href="../snowballs-main/index.html">Снежки</a><a href="../Hot-Winter-main/index.html">Жаркая зима</a><a href="../Quiz-main/index.html">Викторина</a><a href="../Assemble-the-Christmas-tree-main/index.html">Собери ёлку</a><a href="../cleaning-the-snow-main/index.html">Почисти лес</a></nav></noscript>
+</section>
+<footer class="menu-footer"><svg aria-hidden="true"><use href="#paper-snowflake"/></svg><span>Коснись карточки, чтобы начать</span><svg aria-hidden="true"><use href="#paper-snowflake"/></svg></footer>
+</main>
+</body></html>
